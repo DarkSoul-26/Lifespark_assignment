@@ -1,0 +1,11 @@
+target/
+.embuild/
+certs/
+sdkconfig
+sdkconfig.old
+*.bin
+*.pem
+*.key
+__pycache__/
+
+.env
