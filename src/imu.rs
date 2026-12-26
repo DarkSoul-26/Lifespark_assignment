@@ -153,8 +153,8 @@ pub fn run(mut bus: Bus, pin: Gpio14, out: SyncSender<[Sample; BATCH]>) -> anyho
                 }
             }
         })();
-        // After overflow the timer may have wrapped multiple times. Re-anchor
-        // instead of inventing a timestamp or a precise lost-sample count.
+
+        
         if let Err(e) = result {
             println!("IMU recovery: {e}");
         }
